@@ -2,7 +2,7 @@
 
 ## EXP NO: 1	GENERATION AND DETECTION OF AM
 
-### AIM:
+### AIM
 To generate and detect the amplitude modulation and demodulation u s i n g S C I L A B and to calculate modulation index of AM.
 
 ### EQUIPMENTS REQUIRED
@@ -10,7 +10,7 @@ To generate and detect the amplitude modulation and demodulation u s i n g S C I
 
 •	SCI LAB
 
-### THEORY:
+### THEORY
 Modulation can be defined as the process by which the characteristics of carrier wave are varied in accordance with the modulating wave (signal). Modulation is performed in a transmitter by a circuit called a modulator.
 Need for modulation is as follows:
 •	Avoid mixing of signals
@@ -25,7 +25,7 @@ Amplitude Modulation is the process of changing the amplitude of a relatively hi
 3)	Over modulation:	m>1, Em > Ec
 Note: Keep all the switch faults in off position
 
-### Algorithm
+### ALGORITHM
 1.	Define Parameters
 First, define the parameters for your signals:
 •	Carrier frequency (fc)
@@ -63,45 +63,32 @@ Compare the original modulating signal with the demodulated signal. PROCEDURE
 •	If any Error, correct it in code and execute again
 •	Verify the generated waveform using Tabulation and Model Waveform
 
-### Program
+### PROGRAM
+~~~
 Am=1.88;
-
 Ac=1.8*Am;
-
 fm=256;
-
 fc=10*fm;
-
 fs=10*fc;
-
 t=0:1/fs:2/fm;
-
 em=Am*sin(2*3.14*fm*t);
-
 ec=Ac*sin(2*3.14*fc*t);
-
 eam=(Ac+em).*sin(2*3.14*fc*t);
 
-
 subplot(3,1,1);
-
 plot(t,em);
-
 subplot(3,1,2);
-
 plot(t,ec);
-
 subplot(3,1,3);
-
 plot(t,eam);
+~~~
 
-
-### Output Waveform
+### OUTPUT WAVEFORM
 
 <img width="838" height="460" alt="image" src="https://github.com/user-attachments/assets/c2028cc8-1da3-4f98-a4c9-4214fb806359" />
 
 
-### TABULATION:
+### TABULATION
 
 <img width="1280" height="784" alt="image" src="https://github.com/user-attachments/assets/59000838-4fe8-4b8b-821b-867a11b8b491" />
 
